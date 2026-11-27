@@ -1,0 +1,15 @@
+{
+  "name": "node-cicd-app",
+  "version": "1.0.0",
+  "description": "Minimal Node.js app with a GitHub Actions CI/CD pipeline",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "lint": "node --check src/server.js src/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
