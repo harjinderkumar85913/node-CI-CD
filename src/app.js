@@ -8,6 +8,7 @@ function createServer() {
     }
     res.writeHead(200, { 'Content-Type': 'text/plain' });
     res.end('HELLO THIS IS MY CI/CD PIPELINE!\n');
+    res.send("HOW ARE YOU");
   });
 }
 
